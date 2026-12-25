@@ -31,8 +31,8 @@ Grab the latest release zip directly from the [Releases page](https://github.com
 - **Smooth animations (`Float Up` & `Float` by default)** — Open any folder and tap **`✎` (Edit)** to customize per-folder motion with instant live preview:
   - **Motion (open / close / hover)**: `Ripple`, `Pop`, **`Float Up`** *(default)*, `Bloom`, `Tilt`, `Bounce`
   - **Idle (ambient desktop droplet motion)**: `Still`, **`Float`** *(default)*, `Breathe`, `Jiggle`
-- **Top-bar `Folders` menu** — Create a new folder (name + tint swatch) and jump straight into adding apps, open the App Drawer, open/add/delete existing folders, lock positions, toggle visibility, or reset positions.
-- **Non-blocking event handling** — Uses non-swallowing stage listeners so the cursor and other apps stay responsive.
+- **Top-bar `Folders` menu & Settings window** — Create a new folder (name + tint swatch) and jump straight into adding apps, open the App Drawer, open/add/delete existing folders, lock positions, toggle visibility, reset positions, or open the native **Extension Settings (`prefs.js`)** window (also accessible from the gear button in Extension Manager) to apply defaults across all folders live.
+- **Theme-reload safe stylesheet & non-blocking events** — Automatically keeps `stylesheet.css` loaded across user-theme reloads and uses non-swallowing stage listeners so the cursor and other apps stay responsive.
 
 ---
 

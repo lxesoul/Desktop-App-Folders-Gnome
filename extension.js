@@ -1,4 +1,5 @@
 import Clutter from 'gi://Clutter';
+import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 import Meta from 'gi://Meta';
 import St from 'gi://St';
@@ -24,7 +25,11 @@ export default class DesktopAppFoldersExtension extends Extension {
         this._visible = true;
         this._newColor = 'crystal';
 
-        this._store = new FolderStore(() => this._syncWidgets());
+        this._reloadingCss = false;
+        this._store = new FolderStore(() => {
+            this._store.resolveAllOverlaps(Main.layoutManager.primaryMonitor);
+            this._syncWidgets();
+        });
         this._overlay = new OverlayManager(this._store, {
             onStoreChanged: () => this._syncWidgets(),
             findDropletAt: (x, y) => this._findDropletAt(x, y),
@@ -48,11 +53,38 @@ export default class DesktopAppFoldersExtension extends Extension {
             if (this._layer)
                 this._layer.set_size(global.stage.width, global.stage.height);
         });
+        // Keep extension stylesheet loaded even if another theme extension reloads St.Theme
+        const themeCtx = St.ThemeContext.get_for_stage(global.stage);
+        this._connect(themeCtx, 'changed', () => this._ensureStylesheetLoaded());
 
+        this._ensureStylesheetLoaded();
         this._buildTopBarIndicator();
         this._store.resolveAllOverlaps(Main.layoutManager.primaryMonitor);
         this._syncWidgets();
         this._restackLayer();
+    }
+
+    _ensureStylesheetLoaded() {
+        if (this._reloadingCss || !this.path)
+            return;
+        try {
+            const cssPath = GLib.build_filenamev([this.path, 'stylesheet.css']);
+            const cssFile = Gio.File.new_for_path(cssPath);
+            if (!cssFile.query_exists(null))
+                return;
+            const theme = St.ThemeContext.get_for_stage(global.stage).get_theme();
+            if (!theme)
+                return;
+            const loaded = theme.get_custom_stylesheets?.() ?? [];
+            if (loaded.some(f => f.get_path() === cssPath))
+                return;
+            this._reloadingCss = true;
+            theme.load_stylesheet(cssFile);
+        } catch (err) {
+            console.warn('[DesktopAppFolders] Stylesheet reload skipped:', err);
+        } finally {
+            this._reloadingCss = false;
+        }
     }
 
     _connect(obj, signal, handler) {
@@ -213,6 +245,20 @@ export default class DesktopAppFoldersExtension extends Extension {
             this._syncWidgets();
         });
         this._indicator.menu.addMenuItem(resetItem);
+
+        const prefsItem = new PopupMenu.PopupMenuItem('Extension Settings…');
+        prefsItem.connect('activate', () => {
+            this._indicator.menu.close();
+            GLib.idle_add(GLib.PRIORITY_DEFAULT, () => {
+                try {
+                    this.openPreferences();
+                } catch (err) {
+                    console.error('[DesktopAppFolders] Could not open preferences:', err);
+                }
+                return GLib.SOURCE_REMOVE;
+            });
+        });
+        this._indicator.menu.addMenuItem(prefsItem);
 
         Main.panel.addToStatusArea('desktop-app-folders', this._indicator);
         this._rebuildFoldersMenuSection();

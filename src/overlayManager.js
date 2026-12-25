@@ -779,13 +779,19 @@ export class OverlayManager {
 
         const swatches = new St.BoxLayout({
             orientation: Clutter.Orientation.HORIZONTAL,
-            style: 'spacing: 10px;',
+            style: 'spacing: 9px;',
             x_align: Clutter.ActorAlign.CENTER,
+            y_align: Clutter.ActorAlign.CENTER,
         });
+        swatches.add_child(new St.Label({
+            text: 'Tint',
+            style_class: 'daf-motion-row-label',
+            y_align: Clutter.ActorAlign.CENTER,
+        }));
         for (const [key, preset] of Object.entries(DROPLET_PRESETS)) {
             const b = new St.Button({
                 style_class: key === folder.color ? 'daf-swatch daf-selected' : 'daf-swatch',
-                style: `background-color: ${preset.swatch};`,
+                style: `background-color: ${preset.swatch}; width: 26px; height: 26px; border-radius: 999px;`,
                 can_focus: false,
             });
             this._bindBtn(b, () => {
