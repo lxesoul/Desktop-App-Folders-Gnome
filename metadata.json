@@ -1,0 +1,13 @@
+{
+  "uuid": "desktop-app-folders@lxesoul",
+  "name": "Desktop App Folders",
+  "description": "Free-floating thick-glass water-droplet app folders for GNOME Shell 50. Single-click to open, drag folders anywhere with anti-overlap spacing, see 6–9 apps inside each droplet, drag any app from the App Drawer straight into any folder, switch directly between open folders, dismiss by clicking outside, and enjoy Float (default) plus 6 open/close and 4 idle motion presets.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 1,
+  "version-name": "1.0.0",
+  "session-modes": [
+    "user"
+  ]
+}

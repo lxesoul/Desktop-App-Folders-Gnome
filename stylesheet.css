@@ -1,0 +1,532 @@
+/* Desktop App Folders — Flagship Liquid-Glass Water-Droplet Stylesheet (GNOME Shell 50.1) */
+
+.daf-layer {
+    background-color: transparent;
+}
+
+.daf-topbar-btn {
+    spacing: 6px;
+    padding: 0 4px;
+}
+
+.daf-topbar-label {
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+/* Top-bar menu controls */
+.daf-menu-create-box {
+    spacing: 8px;
+    min-width: 274px;
+    padding: 4px 2px;
+}
+
+.daf-menu-section-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(235, 242, 255, 0.72);
+}
+
+.daf-menu-entry {
+    background-color: rgba(255, 255, 255, 0.11);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 11px;
+    padding: 6px 11px;
+    color: #ffffff;
+    font-size: 12.5px;
+    caret-color: #ffffff;
+}
+
+.daf-menu-entry:focus {
+    border-color: rgba(125, 211, 252, 0.72);
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.daf-menu-swatch-row {
+    spacing: 8px;
+    padding: 2px 0;
+}
+
+.daf-swatch-sm {
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(255, 255, 255, 0.34);
+}
+
+.daf-swatch-sm.daf-selected {
+    border: 2.5px solid #ffffff;
+}
+
+.daf-menu-create-btn {
+    padding: 7px 12px;
+    border-radius: 11px;
+    background-color: rgba(255, 255, 255, 0.94);
+    color: #0e1420;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.daf-menu-create-btn:hover {
+    background-color: #ffffff;
+}
+
+.daf-menu-folder-row {
+    spacing: 6px;
+    min-width: 274px;
+}
+
+.daf-menu-folder-open {
+    padding: 6px 8px;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+.daf-menu-folder-open:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.daf-menu-color-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.50);
+}
+
+.daf-menu-folder-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #f8fafc;
+}
+
+.daf-menu-folder-count {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(232, 240, 252, 0.80);
+    background-color: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    padding: 1px 7px;
+}
+
+.daf-menu-row-action {
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.10);
+    color: #f8fafc;
+}
+
+.daf-menu-row-action:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.daf-menu-row-action.daf-danger:hover {
+    background-color: rgba(239, 68, 68, 0.34);
+    color: #ff9e9e;
+}
+
+.daf-menu-empty {
+    font-size: 12px;
+    color: rgba(220, 228, 244, 0.68);
+    padding: 4px 2px;
+}
+
+/* Desktop free-floating folder droplets */
+.daf-folder-root {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+.daf-folder-label-pill {
+    margin-top: 6px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background-color: rgba(10, 14, 24, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: rgba(252, 254, 255, 0.98);
+    font-size: 12px;
+    font-weight: 600;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.72);
+}
+
+.daf-folder-drop-badge {
+    padding: 3px 10px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.96);
+    color: #0e1420;
+    font-size: 10.5px;
+    font-weight: 700;
+}
+
+/* Non-reactive soft atmospheric scrim */
+.daf-scrim {
+    background-color: rgba(4, 7, 14, 0.24);
+}
+
+/* Expanded water-droplet folder card */
+.daf-expanded-shell {
+    background-color: transparent;
+    padding: 0;
+}
+
+.daf-expanded-content {
+    padding: 20px 22px 16px 22px;
+    spacing: 12px;
+    background-color: transparent;
+}
+
+.daf-header-bar {
+    spacing: 8px;
+}
+
+.daf-glass-icon-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: rgba(255, 255, 255, 0.96);
+}
+
+.daf-glass-icon-btn:hover {
+    background-color: rgba(255, 255, 255, 0.26);
+    border-color: rgba(255, 255, 255, 0.50);
+}
+
+.daf-glass-icon-btn:active,
+.daf-glass-icon-btn.daf-active {
+    background-color: rgba(255, 255, 255, 0.94);
+    color: #0f172a;
+    border-color: #ffffff;
+}
+
+.daf-title-btn {
+    padding: 4px 14px;
+    border-radius: 999px;
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+.daf-title-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.24);
+}
+
+.daf-title-label {
+    font-size: 21px;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.62);
+}
+
+.daf-title-count-pill {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(242, 248, 255, 0.92);
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 999px;
+    padding: 2px 8px;
+}
+
+.daf-title-entry {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.50);
+    border-radius: 14px;
+    padding: 4px 12px;
+    min-width: 210px;
+    caret-color: #ffffff;
+    selection-background-color: rgba(125, 211, 252, 0.45);
+}
+
+/* App tile inside expanded droplet */
+.daf-app-tile {
+    padding: 8px 4px 8px 4px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+.daf-app-tile:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.30);
+}
+
+.daf-app-tile.daf-edit-tile {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.daf-app-tile.daf-edit-tile:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.28);
+}
+
+.daf-app-tile.daf-drop-over {
+    background-color: rgba(255, 255, 255, 0.28);
+    border: 1.5px solid rgba(255, 255, 255, 0.80);
+}
+
+.daf-app-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: rgba(252, 254, 255, 0.98);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.80);
+    text-align: center;
+    padding-top: 3px;
+}
+
+.daf-remove-badge {
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    border-radius: 999px;
+    background-color: rgba(239, 68, 68, 0.98);
+    border: 1.5px solid rgba(255, 255, 255, 0.96);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.daf-remove-badge:hover {
+    background-color: #ff5b5b;
+}
+
+.daf-add-tile-well {
+    border-radius: 17px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1.5px dashed rgba(255, 255, 255, 0.48);
+    color: #ffffff;
+}
+
+.daf-app-tile:hover .daf-add-tile-well {
+    background-color: rgba(255, 255, 255, 0.22);
+    border-color: rgba(255, 255, 255, 0.78);
+}
+
+.daf-hint-text {
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(236, 244, 255, 0.82);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.58);
+}
+
+/* Search picker & Floating App Drawer */
+.daf-search-entry {
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+    color: #ffffff;
+    padding: 7px 14px;
+    font-size: 13px;
+    caret-color: #ffffff;
+    selection-background-color: rgba(125, 211, 252, 0.45);
+}
+
+.daf-search-entry:focus {
+    background-color: rgba(255, 255, 255, 0.22);
+    border-color: rgba(255, 255, 255, 0.58);
+}
+
+.daf-pill-btn {
+    padding: 5px 14px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.daf-pill-btn:hover {
+    background-color: rgba(255, 255, 255, 0.26);
+}
+
+.daf-pill-btn.daf-primary {
+    background-color: rgba(255, 255, 255, 0.94);
+    color: #0f172a;
+    border-color: #ffffff;
+}
+
+.daf-pill-btn.daf-danger-pill {
+    color: #ff9c9c;
+    border-color: rgba(255, 130, 130, 0.34);
+    background-color: rgba(239, 68, 68, 0.16);
+}
+
+.daf-pill-btn.daf-danger-pill:hover {
+    background-color: rgba(239, 68, 68, 0.34);
+    color: #ffffff;
+}
+
+.daf-picker-row {
+    padding: 7px 10px;
+    border-radius: 14px;
+    spacing: 12px;
+    background-color: transparent;
+}
+
+.daf-picker-row:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.daf-picker-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #ffffff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.56);
+}
+
+/* Style tray inside ••• menu */
+.daf-style-bar {
+    padding: 10px 14px;
+    border-radius: 22px;
+    background-color: rgba(10, 14, 24, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    spacing: 8px;
+}
+
+.daf-swatch {
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    border: 2px solid rgba(255, 255, 255, 0.34);
+}
+
+.daf-swatch.daf-selected {
+    border: 3px solid #ffffff;
+}
+
+/* Motion / Animation tray inside Edit mode */
+.daf-motion-bar {
+    padding: 10px 14px;
+    border-radius: 22px;
+    background-color: rgba(10, 14, 24, 0.46);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    spacing: 8px;
+}
+
+.daf-motion-row-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(235, 242, 255, 0.78);
+    min-width: 48px;
+}
+
+.daf-motion-pill {
+    padding: 4px 11px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: rgba(255, 255, 255, 0.94);
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+.daf-motion-pill:hover {
+    background-color: rgba(255, 255, 255, 0.26);
+}
+
+.daf-motion-pill.daf-primary {
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #0e1420;
+    border-color: #ffffff;
+}
+
+/* Bottom floating App Drawer */
+.daf-drawer-content {
+    padding: 16px 20px 16px 20px;
+    spacing: 12px;
+    background-color: transparent;
+}
+
+.daf-drawer-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.60);
+}
+
+.daf-drawer-sub {
+    font-size: 11.5px;
+    color: rgba(240, 246, 255, 0.84);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.56);
+}
+
+.daf-drawer-item {
+    padding: 8px 4px 6px 4px;
+    border-radius: 16px;
+    background-color: transparent;
+    border: 1px solid transparent;
+    width: 86px;
+}
+
+.daf-drawer-item:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.34);
+}
+
+/* Context menu popup */
+.daf-context-menu {
+    padding: 6px;
+    border-radius: 18px;
+    background-color: rgba(14, 18, 30, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    spacing: 2px;
+}
+
+.daf-context-item {
+    padding: 7px 12px;
+    border-radius: 11px;
+    color: #f8fafc;
+    font-size: 12.5px;
+    font-weight: 500;
+    background-color: transparent;
+    text-align: left;
+}
+
+.daf-context-item:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.daf-context-item.daf-danger {
+    color: #ff8e8e;
+}
+
+.daf-context-item.daf-danger:hover {
+    background-color: rgba(239, 68, 68, 0.26);
+}
+
+/* Floating drag ghost */
+.daf-drag-ghost {
+    padding: 8px;
+    border-radius: 22px;
+    background-color: rgba(255, 255, 255, 0.24);
+    border: 1.5px solid rgba(255, 255, 255, 0.58);
+}
+
+/* Pager switcher dock */
+.daf-pager-bar {
+    padding: 5px 12px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    spacing: 9px;
+}
+
+.daf-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.42);
+    padding: 0;
+}
+
+.daf-dot.daf-active {
+    width: 24px;
+    background-color: rgba(255, 255, 255, 0.96);
+}
